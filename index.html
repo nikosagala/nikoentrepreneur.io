@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home - Niko</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #020617;
+    padding: 15px 0;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 900px;
+}
+
+/* CARD */
+.card {
+    background: #1e293b; /* lebih terang biar kontras */
+    border: none;
+    border-radius: 18px;
+    padding: 50px 30px;
+    animation: fadeUp 1s ease;
+}
+
+/* FOTO */
+.profile-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #6366f1;
+    margin-bottom: 20px;
+}
+
+/* JUDUL */
+h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: #f8fafc;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+
+/* TEXT */
+p {
+    font-size: 16px;
+    color: #cbd5f5;
+    margin-bottom: 6px;
+}
+
+/* BUTTON */
+.btn-primary {
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    border: none;
+    padding: 12px 30px;
+    font-size: 16px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+.btn-primary:hover {
+    transform: scale(1.05);
+}
+
+/* HOVER TEXT */
+.hover-text {
+    transition: 0.3s;
+}
+.hover-text:hover {
+    transform: translateY(-3px);
+    color: #a78bfa;
+}
+
+/* SPACING */
+.mt-5 {
+    margin-top: 100px !important;
+}
+
+/* ANIMASI */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-dark">
+<div class="container">
+    <a class="navbar-brand">Niko</a>
+    <div>
+        <a class="btn btn-outline-light me-2" href="index.html">Home</a>
+        <a class="btn btn-outline-light me-2" href="about.html">About</a>
+        <a class="btn btn-outline-light" href="contact.html">Contact</a>
+    </div>
+</div>
+</nav>
+
+<div class="container mt-5">
+<div class="card text-center shadow">
+
+<img src="foto.jpeg" class="profile-img mx-auto">
+
+<h3 class="hover-text">Niko Aldhyra Sagala</h3>
+<p class="hover-text">NIM: 7243250039</p>
+<p class="hover-text">Bisnis Digital</p>
+
+<a href="about.html" class="btn btn-primary">About Me</a>
+
+</div>
+</div>
+
+</body>
+</html>
